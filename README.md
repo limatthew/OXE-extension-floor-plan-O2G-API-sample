@@ -16,8 +16,8 @@ In File Station:
 Step 3 — Set your passwords before building
 In File Station, open docker-compose.yml with Text Editor (install from Package Center if needed) and change:
 yaml
-ADMIN_PASSWORD: ${ADMIN_PASSWORD:-admin}        # ← replace 'admin' with your password
-ADMIN_SECRET: ${ADMIN_SECRET:-change-me...}     # ← replace with a long random string
+ADMIN_PASSWORD: ${ADMIN_PASSWORD:-admin}         ← replace 'admin' with your password
+ADMIN_SECRET: ${ADMIN_SECRET:-change-me...}      ← replace with a long random string
 (Alternatively leave it and use a .env file — but editing directly is simplest for a one-off.)
 Step 4 — Create the project
 1.	Open Container Manager → left menu Project → Create.
