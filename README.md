@@ -33,8 +33,8 @@ Container Manager now builds the image from the Dockerfile and starts the contai
 If the build fails with out-of-memory errors on a 1–2 GB RAM model, tell me — the fallback is building the image on a PC (docker build + docker save), then importing the .tar via Container Manager → Image → Add.
 
 Step 5 — Use it
-•	Status board: http://<nas-ip>:3000/
-•	Admin portal: http://<nas-ip>:3000/admin → sign in with your ADMIN_PASSWORD
+•	Status board: http://[nas-ip]:3000/
+•	Admin portal: http://[nas-ip]:3000/admin → sign in with your ADMIN_PASSWORD
 •	Upload a floor plan, place markers, Publish — the layout lands in /volume1/docker/oxe-status-board/layout.json (visible in File Station, backup-able with Hyper Backup).
 
 Step 6 — Daily operations
